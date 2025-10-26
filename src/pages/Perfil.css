@@ -1,3 +1,32 @@
 
 
 
+.div-perfil{
+margin-top: 100px;
+
+}
+
+
+.main-area {
+  display: flex;
+  flex: 1;             
+  flex-wrap: nowrap;
+}
+
+/* El aside “sidebar” */
+.main-area > .aside, 
+.main-area > Aside {
+  width: 150px;       
+}
+
+.custom-aside{
+
+    margin-top: 200px;
+    border-bottom-right-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+
+.custom-footer{
+    margin-top: 0px;
+}

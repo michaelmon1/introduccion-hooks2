@@ -5,7 +5,7 @@ body{
 }
 
 .custom-aside {
-  width: 150px;
+  width: 250px;
   height: 60vh;
   background-color:darkturquoise;
   color: white;
@@ -17,6 +17,7 @@ body{
   justify-content: space-between;
   transition: width 0.3s ease;
   position: static;
+  margin-bottom: 200px;
 }
 
 .aside-header {

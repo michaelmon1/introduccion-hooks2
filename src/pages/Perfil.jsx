@@ -8,13 +8,15 @@ import './Perfil.css'
 import InformacionPerfil from '../components/InformacionPerfil'
 function Perfil() {
   return (
-    <div>
-           <Header/> 
-            <div>
-                        <Aside/>
-                        <InformacionPerfil/>
+    <div className="home-container">
+      <Header />
 
-            </div>
+      <div className="main-area">
+        <Aside />
+        <InformacionPerfil />
+      </div>
+
+      <Footer />
     </div>
   )
 }

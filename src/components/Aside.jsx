@@ -11,6 +11,7 @@ function Aside() {
       </div>
 
       <nav className="aside-nav">
+        <Link to="/Home" className="aside-link">Home</Link>
         <Link to="/notas" className="aside-link">Mis Notas</Link>
         <Link to="/Materias" className="aside-link">Mis Materias</Link>
         <Link to="/perfil" className="aside-link">Perfil</Link>
