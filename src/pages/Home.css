@@ -1,0 +1,16 @@
+
+
+
+
+.main-area {
+  display: flex;
+  flex: 1;             
+  flex-wrap: nowrap;
+}
+
+/* El aside “sidebar” */
+.main-area > .aside, 
+.main-area > Aside {
+  width: 150px;       
+}
+

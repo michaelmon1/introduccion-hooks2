@@ -1,0 +1,89 @@
+
+body{
+
+    background-color: #D3D3D3;
+}
+
+.custom-aside {
+  width: 150px;
+  height: 60vh;
+  background-color:darkturquoise;
+  color: white;
+  padding: 1.5rem 1rem;
+  box-shadow: 3px 0 10px rgba(0, 0, 0, 0.1);
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: width 0.3s ease;
+  position: static;
+}
+
+.aside-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.aside-header h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0;
+  margin-top: 50px;
+}
+
+.aside-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 120px;
+  margin-left: 20px;
+  width: 90px;
+}
+
+.aside-link {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.8rem 1rem;
+  border-radius: 12px;
+  transition: 0.3s;
+   background-color: #ffffff;
+  color: #008cff;
+  text-decoration: none;
+  padding: 0.6rem 1.5rem;
+  border-radius: 12px;
+  font-weight: 600;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
+
+.aside-link:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: translateX(4px);
+}
+
+@media (max-width: 900px) {
+  .custom-aside {
+    width: 100%;
+    height: auto;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    padding: 1rem;
+    border-radius: 0 0 25px 25px;
+  }
+
+  .aside-header {
+    display: none;
+  }
+
+  .aside-nav {
+    flex-direction: row;
+    gap: 0.5rem;
+  }
+
+  .aside-link {
+    font-size: 0.9rem;
+    padding: 0.5rem 0.8rem;
+  }
+}

@@ -1,0 +1,61 @@
+
+
+.custom-header {
+  width: 95.8%;
+  background-color:darkturquoise;
+  color: #fff;
+  padding: 1.5rem 2rem;
+  display: flex; 
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  font-family: 'Poppins', sans-serif;
+  position:absolute;
+  top: 0;
+  
+
+
+}
+
+.header-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.header-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.header-subtitle {
+  font-size: 1rem;
+  font-weight: 400;
+  opacity: 0.9;
+  margin-top: 0.3rem;
+}
+
+/* Para que el resto de la página no quede debajo del header */
+body {
+  margin: 0;
+  padding-top: 100px;
+}
+
+
+.login-btn {
+  background-color: #ffffff;
+  color: #008cff;
+  text-decoration: none;
+  padding: 0.6rem 1.5rem;
+  border-radius: 12px;
+  font-weight: 600;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
+
+.login-btn:hover {
+  background-color: #e3f2ff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+

@@ -1,0 +1,115 @@
+
+
+.div-perfil {
+  background-color: #ffffff;
+  width: 90%;
+  max-width: 800px;
+  padding: 2rem 3rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  animation: fadeIn 0.4s ease-in-out;
+  margin-left: 400px;
+  margin-bottom: 100px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.seccion-foto {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.perfil-foto {
+  width: 120px;
+  height: 120px;
+  background: linear-gradient(135deg, #4a90e2, #007aff);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 122, 255, 0.3);
+}
+
+.perfil-nombre {
+  font-size: 1.5rem;
+  color: #333;
+  font-weight: 700;
+}
+
+.perfil-info {
+  text-align: left;
+}
+
+.infoGrupo {
+  margin-bottom: 1.5rem;
+  background-color: #f8f9fb;
+  border-radius: 10px;
+  padding: 1rem 1.5rem;
+  transition: all 0.2s ease-in-out;
+}
+
+.infoGrupo:hover {
+  background-color: #eef3ff;
+}
+
+.info-titulo {
+  color: #007aff;
+  font-size: 1.1rem;
+  margin-bottom: 0.8rem;
+  border-bottom: 2px solid #007aff30;
+  padding-bottom: 0.3rem;
+}
+
+.info-campo {
+  margin: 0.5rem 0;
+}
+
+.campo-label {
+  font-weight: 600;
+  color: #333;
+}
+
+.campo-valor {
+  color: #555;
+  margin-left: 4px;
+}
+
+/* Botón editar */
+.acciones {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+.perfil-editar {
+  background: #007aff;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  padding: 0.7rem 1.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: background 0.3s ease;
+}
+
+.perfil-editar:hover {
+  background: #005ecb;
+}
+
+.icono-editar {
+  width: 20px;
+  height: 20px;
+}
